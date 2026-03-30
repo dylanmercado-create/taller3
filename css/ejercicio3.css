@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    background: white;
+}
+
+.header {
+    text-align: center;
+    padding: 10px;
+}
+
+.menu {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: blue;
+}
+
+.contenido {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.izquierda {
+    width: 40%;
+}
+
+.centro {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.derecha {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    background: #ddd;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.grande img {
+    height: 300px;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
+
+.mini {
+    background: #ccc;
+    height: 80px;
+    flex: 1;
+}
+
+.lado {
+    background: #ccc;
+    height: 80px;
+}
+.derecha img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+}
